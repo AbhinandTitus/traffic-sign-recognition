@@ -1,0 +1,26 @@
+{
+  "best_val_acc": 0.9996382054992764,
+  "specialist_test_acc": 0.9930348258706467,
+  "specialist_macro_f1": 0.9933526233230455,
+  "specialist_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    15,
+    16,
+    32,
+    41,
+    42
+  ],
+  "num_specialist_classes": 16,
+  "epochs_trained": 40,
+  "model": "EfficientNet-B0-Specialist"
+}

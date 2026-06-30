@@ -1,0 +1,38 @@
+# Fusion Module Configuration
+num_classes: 43
+device: cuda
+mixed_precision: true
+
+# Fusion variants to train
+variants:
+  - baseline_symbol_only
+  - baseline_specialist_only
+  - naive_avg
+  - learned_mlp
+  - degradation_aware_mlp
+
+# MLP fusion architecture
+mlp:
+  hidden_dims: [256, 128, 64]
+  dropout: 0.3
+  activation: relu
+
+# Degradation-aware MLP (main proposed method)
+degradation_aware:
+  expert_features_dim: 86  # 43 + 43 class probs
+  degradation_features_dim: 7  # degradation feature vector size
+  hidden_dims: [256, 128, 64]
+  dropout: 0.3
+
+# Training
+epochs: 30
+batch_size: 256
+lr: 0.001
+weight_decay: 1.0e-4
+scheduler: cosine
+
+# Paths
+symbol_expert_checkpoint: outputs/checkpoints/symbol_expert_best.pth
+specialist_expert_checkpoint: outputs/checkpoints/specialist_expert_best.pth
+fusion_checkpoint_dir: outputs/checkpoints
+results_dir: outputs/tables

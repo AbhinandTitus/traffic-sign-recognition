@@ -1,0 +1,9 @@
+{
+  "best_val_acc": 1.0,
+  "test_acc": 0.9891528107680126,
+  "test_loss": 0.7193957158807527,
+  "macro_f1": 0.9809257775102708,
+  "epochs_trained": 40,
+  "model": "EfficientNet-B0",
+  "num_classes": 43
+}

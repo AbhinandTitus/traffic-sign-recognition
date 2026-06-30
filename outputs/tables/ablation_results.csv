@@ -1,0 +1,6 @@
+variant,test_acc,val_acc
+baseline_symbol_only,0.9891528107680126,
+baseline_specialist_only,0.47410926365795725,
+naive_avg,0.47561361836896277,
+learned_mlp,0.989390340459224,0.9998297002724795
+degradation_aware_mlp,0.989390340459224,1.0

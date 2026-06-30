@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+notebooks/
+
+# Data files (large — 7.5GB raw datasets)
+data/
+*.zip
+*.tar.gz
+*.h5
+*.hdf5
+
+# ONNX / TF model formats (not used)
+*.onnx
+*.pb
+
+# Logs
+outputs/logs/
+*.log
+wandb/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Empty source directories
+src/ui/
+src/inference/
+src/data/
+src/experts/optional_ocr/
+
+# Predictions cache
+outputs/predictions/

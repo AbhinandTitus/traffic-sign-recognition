@@ -1,0 +1,11 @@
+model,test_accuracy,macro_f1,condition
+symbol_expert,0.9892,0.9809,clean
+specialist_expert,0.4741,0.2372,clean
+fusion_degradation_aware,0.9894,0.9814,clean
+symbol_expert,0.7332,N/A,avg_gaussian_blur
+symbol_expert,0.7596,N/A,avg_motion_blur
+symbol_expert,0.6901,N/A,avg_gaussian_noise
+symbol_expert,0.9813,N/A,avg_brightness
+symbol_expert,0.9757,N/A,avg_contrast
+symbol_expert,0.9726,N/A,avg_haze
+symbol_expert,0.8098,N/A,avg_jpeg_artifact

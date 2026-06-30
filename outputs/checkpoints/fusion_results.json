@@ -1,0 +1,19 @@
+{
+  "baseline_symbol_only": {
+    "test_acc": 0.9891528107680126
+  },
+  "baseline_specialist_only": {
+    "test_acc": 0.47410926365795725
+  },
+  "naive_avg": {
+    "test_acc": 0.47561361836896277
+  },
+  "learned_mlp": {
+    "val_acc": 0.9998297002724795,
+    "test_acc": 0.989390340459224
+  },
+  "degradation_aware_mlp": {
+    "val_acc": 1.0,
+    "test_acc": 0.989390340459224
+  }
+}

@@ -1,0 +1,44 @@
+# Classifier Configuration (Symbol Expert - Expert 1)
+model_name: efficientnet_b0
+num_classes: 43
+pretrained: true
+img_size: 48
+
+# Training
+epochs: 40
+batch_size: 64
+num_workers: 4
+pin_memory: true
+device: cuda
+mixed_precision: true
+
+# Optimizer
+optimizer: AdamW
+lr: 0.001
+weight_decay: 0.01
+scheduler: cosine
+warmup_epochs: 3
+min_lr: 1.0e-6
+
+# Augmentation (training)
+augmentation:
+  random_crop: true
+  horizontal_flip: false  # Signs not horizontally symmetric
+  color_jitter: true
+  brightness: 0.2
+  contrast: 0.2
+  saturation: 0.1
+  rotation: 15
+  random_erasing: 0.1
+  normalize_mean: [0.3398, 0.3117, 0.3210]
+  normalize_std: [0.2755, 0.2643, 0.2712]
+
+# Checkpointing
+checkpoint_dir: outputs/checkpoints
+save_top_k: 3
+save_every_n_epochs: 5
+
+# Paths
+train_dir: data/processed/train
+val_dir: data/processed/val
+test_dir: data/processed/test

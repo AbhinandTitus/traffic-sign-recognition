@@ -1,0 +1,19 @@
+# General Training Configuration
+seed: 42
+device: cuda
+cudnn_benchmark: true
+
+# Logging
+log_interval: 50
+eval_interval: 1
+
+# Specialist Expert
+specialist:
+  model_name: efficientnet_b0
+  num_specialist_classes: 16  # speed limit + confusables
+  pretrained: true
+  img_size: 48
+  epochs: 40
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.01

@@ -1,0 +1,10 @@
+{
+  "optimal_temperature": 1.0741857290267944,
+  "pre_calibration_ece_val": 0.0899792912870402,
+  "post_calibration_ece_val": 0.13059737701831786,
+  "pre_calibration_ece_test": 0.08606085675228048,
+  "post_calibration_ece_test": 0.1252562067771562,
+  "risk_coverage_aurc": 0.005062733830106891,
+  "mean_confidence_pre": 0.90576171875,
+  "mean_confidence_post": 0.865234375
+}

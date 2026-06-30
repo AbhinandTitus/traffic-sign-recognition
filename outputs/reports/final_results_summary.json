@@ -1,0 +1,56 @@
+{
+  "clean_test_results": {
+    "symbol_expert": {
+      "acc": 0.9891528107680126,
+      "macro_f1": 0.9809257775102708
+    },
+    "specialist_expert": {
+      "acc": 0.47410926365795725,
+      "macro_f1": 0.23723222729903984
+    },
+    "fusion_degradation_aware": {
+      "acc": 0.989390340459224,
+      "macro_f1": 0.9813649455660559
+    }
+  },
+  "degradation_by_corruption": {
+    "gaussian_blur": {
+      "1": 0.9553444180522566,
+      "2": 0.7635787806809184,
+      "3": 0.4807600950118765
+    },
+    "motion_blur": {
+      "1": 0.9377672209026128,
+      "2": 0.7483768804433888,
+      "3": 0.5926365795724465
+    },
+    "gaussian_noise": {
+      "1": 0.9167062549485352,
+      "2": 0.7155186064924782,
+      "3": 0.43808392715756134
+    },
+    "brightness": {
+      "1": 0.9867775138558986,
+      "2": 0.9843230403800475,
+      "3": 0.9729216152019002
+    },
+    "contrast": {
+      "1": 0.986381631037213,
+      "2": 0.9818685669041963,
+      "3": 0.9588281868566905
+    },
+    "haze": {
+      "1": 0.9868566904196358,
+      "2": 0.9795724465558194,
+      "3": 0.9513855898653999
+    },
+    "jpeg_artifact": {
+      "1": 0.9534441805225653,
+      "2": 0.8997624703087886,
+      "3": 0.5761678543151227
+    }
+  },
+  "symbol_expert_file": "/home/fortwolf/projects/img_proj/outputs/checkpoints/symbol_expert_best.pth",
+  "specialist_expert_file": "/home/fortwolf/projects/img_proj/outputs/checkpoints/specialist_expert_best.pth",
+  "fusion_file": "/home/fortwolf/projects/img_proj/outputs/checkpoints/fusion_degradation_aware_mlp_best.pth"
+}

@@ -1,0 +1,11 @@
+abstain_threshold: 0.5
+confidence_threshold: 0.3
+detector_model: outputs/checkpoints/detector_yolov8n/weights/best.pt
+device: cuda
+fusion_checkpoint: outputs/checkpoints/fusion_degradation_aware_best.pth
+img_size: 48
+port: 8501
+specialist_expert_checkpoint: outputs/checkpoints/specialist_expert_best.pth
+symbol_expert_checkpoint: outputs/checkpoints/symbol_expert_best.pth
+temperature: 1.0741857290267944
+title: Traffic Sign Recognition Demo

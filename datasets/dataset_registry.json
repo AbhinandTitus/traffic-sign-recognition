@@ -1,0 +1,52 @@
+{
+  "datasets": {
+    "GTSRB": {
+      "full_name": "German Traffic Sign Recognition Benchmark",
+      "task": "classification",
+      "num_classes": 43,
+      "train_images": 39209,
+      "test_images": 12630,
+      "image_format": "PPM",
+      "license": "Unknown (academic use)",
+      "citation": "Stallkamp, J., Schlipsing, M., Salmen, J., Igel, C. (2012). Man vs. computer: Benchmarking machine learning algorithms for traffic sign recognition. Neural Networks, 32, 323-332.",
+      "urls": {
+        "train": "https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/GTSRB_Final_Training_Images.zip",
+        "test": "https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/GTSRB_Final_Test_Images.zip",
+        "test_gt": "https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/GTSRB_Final_Test_GT.zip"
+      },
+      "local_path": "data/raw/gtsrb",
+      "status": "pending"
+    },
+    "GTSDB": {
+      "full_name": "German Traffic Sign Detection Benchmark",
+      "task": "detection",
+      "num_images": 900,
+      "image_format": "PPM",
+      "license": "Unknown (academic use)",
+      "citation": "Houben, S., Stallkamp, J., Salmen, J., Schlipsing, M., Igel, C. (2013). Detection of traffic signs in real-world images: The German Traffic Sign Detection Benchmark. Proceedings of the IJCNN.",
+      "urls": {
+        "full": "https://sid.erda.dk/public/archives/ff17dc924eba88d5d01a807357d6614c/FullIJCNN2013.zip"
+      },
+      "local_path": "data/raw/gtsdb",
+      "status": "pending"
+    },
+    "GTSRB_Corruption_Benchmark": {
+      "full_name": "GTSRB Corruption Benchmark (locally generated)",
+      "task": "robustness_evaluation",
+      "source": "Generated from GTSRB test set",
+      "corruptions": [
+        "gaussian_blur",
+        "motion_blur",
+        "gaussian_noise",
+        "brightness",
+        "contrast",
+        "haze",
+        "jpeg_artifact"
+      ],
+      "severities": [1, 2, 3],
+      "seed": 42,
+      "local_path": "data/processed/corruption_benchmark",
+      "status": "pending"
+    }
+  }
+}

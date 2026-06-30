@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "traffic-sign-recognition"
+version = "0.1.0"
+description = "Degradation-Aware Multi-Expert Fusion for Robust Traffic Sign Recognition with Calibrated Abstention"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Research Team"}
+]
+keywords = ["traffic sign recognition", "degradation", "fusion", "calibration"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
